@@ -1,0 +1,21 @@
+Fitter Status : Successful - Wed Jun 10 19:44:06 2026
+Quartus Prime Version : 26.1.0 Build 110 03/26/2026 SC Pro Edition
+Revision Name : toplayer
+Top-level Entity Name : top_layer
+Family : Cyclone 10 GX
+Device : 10CX220YF672E5G
+Timing Models : Final
+Power Models : Final
+Device Status : Final
+Logic utilization (in ALMs) : 1,689 / 80,330 ( 2 % )
+  * Logic utilization warning : A large number of ALMs contain virtual pins and count towards logic utilization
+  * ALMs containing virtual pins : 581 / 80,330 ( < 1 % )
+Total registers : 2467
+Total pins : 0 / 284 ( 0 % )
+Total virtual pins : 1,160
+Total block memory bits : 0 / 12,021,760 ( 0 % )
+Total RAM Blocks : 0 / 587 ( 0 % )
+Total DSP Blocks : 0 / 192 ( 0 % )
+Total HSSI RX channels : 0 / 10 ( 0 % )
+Total HSSI TX channels : 0 / 10 ( 0 % )
+Total PLLs : 0 / 27 ( 0 % )

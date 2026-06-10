@@ -1,0 +1,43 @@
+# ModelSim
+work/
+*.wlf
+wlf*
+transcript
+*.mpf
+*.cr.mti
+*.do.bak
+
+# Quartus
+db/
+incremental_db/
+output_files/
+*.qws
+*.smsg
+*.done
+*.sld
+*.sldtmp
+*.pin
+*.qarlog
+
+# Vivado
+*.jou
+*.log
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.gen/
+vivado*.str
+
+# Editor backups
+*.bak
+*~
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Vivado project backup (kept locally for reference, not version-controlled)
+archive/vivado_project_1_backup/

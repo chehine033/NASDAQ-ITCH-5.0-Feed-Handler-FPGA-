@@ -1,0 +1,20 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Setup 'clk'
+Slack : 0.569
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+Type  : Hold 'clk'
+Slack : 0.018
+TNS   : 0.000
+Corner: Fast 900mV 0C Model
+
+Type  : Minimum Pulse Width 'clk'
+Slack : 3.117
+TNS   : 0.000
+Corner: Slow 900mV 0C Model
+
+------------------------------------------------------------

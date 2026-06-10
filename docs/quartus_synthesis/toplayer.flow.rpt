@@ -1,0 +1,125 @@
+Flow report for toplayer
+Wed Jun 10 19:45:00 2026
+Quartus Prime Version 26.1.0 Build 110 03/26/2026 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Flow Summary
+  2. Flow Settings
+  3. Flow Non-Default Global Settings
+  4. Flow Elapsed Time
+  5. Flow OS Summary
+  6. Flow Log
+  7. Legal Notice
+
+
+
++--------------------------------------------------------------------------+
+; Flow Summary                                                             ;
++-----------------------------+--------------------------------------------+
+; Flow Status                 ; Successful - Wed Jun 10 19:45:00 2026      ;
+; Quartus Prime Version       ; 26.1.0 Build 110 03/26/2026 SC Pro Edition ;
+; Revision Name               ; toplayer                                   ;
+; Top-level Entity Name       ; top_layer                                  ;
+; Family                      ; Cyclone 10 GX                              ;
+; Device                      ; 10CX220YF672E5G                            ;
+; Timing Models               ; Final                                      ;
+; Power Models                ; Final                                      ;
+; Device Status               ; Final                                      ;
+; Logic utilization (in ALMs) ; 1,689 / 80,330 ( 2 % )                     ;
+; Total registers             ; 2467                                       ;
+; Total pins                  ; 0 / 284 ( 0 % )                            ;
+; Total virtual pins          ; 1,160                                      ;
+; Total block memory bits     ; 0 / 12,021,760 ( 0 % )                     ;
+; Total RAM Blocks            ; 0 / 587 ( 0 % )                            ;
+; Total DSP Blocks            ; 0 / 192 ( 0 % )                            ;
+; Total HSSI RX channels      ; 0 / 10 ( 0 % )                             ;
+; Total HSSI TX channels      ; 0 / 10 ( 0 % )                             ;
+; Total PLLs                  ; 0 / 27 ( 0 % )                             ;
++-----------------------------+--------------------------------------------+
+
+
++-----------------------------------------+
+; Flow Settings                           ;
++-------------------+---------------------+
+; Option            ; Setting             ;
++-------------------+---------------------+
+; Start date & time ; 06/10/2026 19:41:28 ;
+; Main task         ; Compilation         ;
+; Revision Name     ; toplayer            ;
++-------------------+---------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                                            ;
++-------------------------------+------------------------------------------------------------------+---------------+-------------+------------+
+; Assignment Name               ; Value                                                            ; Default Value ; Entity Name ; Section Id ;
++-------------------------------+------------------------------------------------------------------+---------------+-------------+------------+
+; COMPILER_SIGNATURE_ID         ; 92404075157.178111689218800                                      ; --            ; --          ; --         ;
+; MAX_CORE_JUNCTION_TEMP        ; 100                                                              ; --            ; --          ; --         ;
+; MIN_CORE_JUNCTION_TEMP        ; 0                                                                ; --            ; --          ; --         ;
+; POWER_APPLY_THERMAL_MARGIN    ; -- (Not supported for targeted family)                           ; Off           ; --          ; --         ;
+; POWER_BOARD_THERMAL_MODEL     ; None (CONSERVATIVE)                                              ; --            ; --          ; --         ;
+; POWER_PRESET_COOLING_SOLUTION ; 23 MM HEAT SINK WITH 200 LFPM AIRFLOW                            ; --            ; --          ; --         ;
+; PROJECT_OUTPUT_DIRECTORY      ; D:/projects/VHDL/quartus nasdaq synthethis-attempt2/output_files ; --            ; --          ; --         ;
+; TOP_LEVEL_ENTITY              ; top_layer                                                        ; toplayer      ; --          ; --         ;
++-------------------------------+------------------------------------------------------------------+---------------+-------------+------------+
+
+
++------------------------------------------------------+
+; Flow Elapsed Time                                    ;
++-----------------+--------------+---------------------+
+; Module Name     ; Elapsed Time ; Peak Virtual Memory ;
++-----------------+--------------+---------------------+
+; Synthesis       ; 00:00:42     ; 833 MB              ;
+; Fitter          ; 00:02:02     ; 3031 MB             ;
+; Timing Analyzer ; 00:00:15     ; 1755 MB             ;
+; Assembler       ; 00:00:16     ; 2028 MB             ;
+; Total           ; 00:03:15     ; --                  ;
++-----------------+--------------+---------------------+
+
+
++-------------------------------------------------------------------------------+
+; Flow OS Summary                                                               ;
++-----------------+------------------+------------+------------+----------------+
+; Module Name     ; Machine Hostname ; OS Name    ; OS Version ; Processor type ;
++-----------------+------------------+------------+------------+----------------+
+; Synthesis       ; DESKTOP-KSNECFJ  ; Windows 10 ; 10.0.19045 ; x86_64         ;
+; Fitter          ; DESKTOP-KSNECFJ  ; Windows 10 ; 10.0.19045 ; x86_64         ;
+; Timing Analyzer ; DESKTOP-KSNECFJ  ; Windows 10 ; 10.0.19045 ; x86_64         ;
+; Assembler       ; DESKTOP-KSNECFJ  ; Windows 10 ; 10.0.19045 ; x86_64         ;
++-----------------+------------------+------------+------------+----------------+
+
+
+------------
+; Flow Log ;
+------------
+quartus_syn --read_settings_files=on --write_settings_files=off toplayer -c toplayer
+quartus_fit --read_settings_files=on --write_settings_files=off toplayer -c toplayer
+quartus_sta toplayer -c toplayer --mode=finalize
+quartus_asm --read_settings_files=on --write_settings_files=off toplayer -c toplayer
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2026  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
